@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\TaxiSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BFD1D526-5751-49EB-A79B-EDB47D2C3F89}|TaxiSystem\\TaxiSystem.csproj|c:\\users\\user\\source\\repos\\taxisystem\\taxisystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BFD1D526-5751-49EB-A79B-EDB47D2C3F89}|TaxiSystem\\TaxiSystem.csproj|solutionrelative:taxisystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\TaxiSystem\\TaxiSystem\\Program.cs",
+              "RelativeDocumentMoniker": "TaxiSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\TaxiSystem\\TaxiSystem\\Program.cs",
+              "RelativeToolTip": "TaxiSystem\\Program.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAQwLoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:12:06.395Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\bin\Debug\net8.0\TaxiSystem.exe
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\bin\Debug\net8.0\TaxiSystem.deps.json
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\bin\Debug\net8.0\TaxiSystem.runtimeconfig.json
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\bin\Debug\net8.0\TaxiSystem.dll
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\bin\Debug\net8.0\TaxiSystem.pdb
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.AssemblyInfo.cs
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.dll
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\refint\TaxiSystem.dll
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.pdb
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\TaxiSystem.genruntimeconfig.cache
+C:\Users\User\source\repos\TaxiSystem\TaxiSystem\obj\Debug\net8.0\ref\TaxiSystem.dll
